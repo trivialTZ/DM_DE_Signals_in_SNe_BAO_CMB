@@ -7,6 +7,12 @@ This repository contains the code and analysis scripts accompanying the paper:
 
 The project investigates whether an underlying dynamical dark energy (w₀wₐCDM) cosmology can naturally produce the observed discrepancies in the matter density parameter (Ωₘ) and the Hubble constant (H₀) when individual cosmological probes—Type Ia Supernovae (SNe), Baryon Acoustic Oscillations (BAO), and the Cosmic Microwave Background (CMB)—are analyzed under the ΛCDM framework.
 
+## Revised Figure 3 calculation
+
+The [updated calculation and tests](refit/README.md) reproduce the [interactive animation](https://trivialtz.github.io/#energy) using weighted DES24 posterior draws, corrected BAO mock parameters and independent fits for each probe. It removes a numerical selection effect in the archived supernova fits. Run the revised calculation with `python -m refit --chain PATH` from the repository root.
+
+The figure below and `_Figure3.ipynb` retain the published results. The [original release](https://github.com/trivialTZ/DM_DE_Signals_in_SNe_BAO_CMB/tree/5c2c0e95fe38ee24d29f0728abc929d908b17a29) preserves the historical code, notebook outputs and input selection.
+
 ---
 <div align="center">
   <img src="data/combined_plot.png" alt="Figure 3" width="80%"/>
@@ -90,7 +96,7 @@ emcee
 You can install them with:
 
 ```bash
-pip install numpy matplotlib scipy joblib tqdm pickle corner pandas astropy chainconsumer emcee
+pip install numpy matplotlib scipy joblib tqdm corner pandas astropy chainconsumer emcee
 ```
 
 ---

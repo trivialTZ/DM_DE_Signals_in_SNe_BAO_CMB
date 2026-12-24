@@ -1,0 +1,24 @@
+{
+  "n": 11000,
+  "seed": 241204430,
+  "unique": 5808,
+  "python": "3.11.8",
+  "numpy": "2.4.4",
+  "scipy": "1.17.0",
+  "inputs_sha256": {
+    "fw0wacdm_planck+SN+eBOSS+3x2pt.txt": "6a0470f7edfd1d8e8abf69e183215d40984ecd0ce45c3931f837d14bbe4a3a64",
+    "DES-SN5YR_HD.csv": "95ab1e9f5460a056de37d2b4e28df73ce0c7fd471baba9fb37f1667f41b7901c",
+    "STAT+SYS.txt.gz": "20bc94a881893235a94fc5a1b1c995f4b35bfae333996c2a0ce2696cb05381f2"
+  },
+  "counts": {
+    "sne": {
+      "ok": 11000
+    },
+    "bao": {
+      "ok": 11000
+    },
+    "cmb": {
+      "ok": 11000
+    }
+  }
+}

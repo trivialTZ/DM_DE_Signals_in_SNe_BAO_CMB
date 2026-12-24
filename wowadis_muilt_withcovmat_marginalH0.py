@@ -1,3 +1,5 @@
+# Historical worker implementations. The revised Figure 3 calculation
+# runs via python -m refit and the final two cells of dommbacktowowa.ipynb.
 from multiprocessing import get_context, Pool
 import emcee
 from astropy.cosmology import FlatLambdaCDM, Flatw0waCDM
@@ -453,7 +455,7 @@ def data_obs_from_waw0_cosmology(z, w0, wa, om0, type_for_cosmo, model_M=0 ,H0=7
             data_obs['dv'] = bao_dv_dr(z_dv, H0=H0, Om0=om0, w0=w0, wa=wa)
         if 'fap' in z:
             z_fap = z['fap']
-            data_obs['fap'] = bao_fap(z_fap, H0=H0, Om0=om0, w0=wa, wa=wa)
+            data_obs['fap'] = bao_fap(z_fap, H0=H0, Om0=om0, w0=w0, wa=wa)
     else:
         raise ValueError(f"Type {_type} not recognized")
     return data_obs

@@ -1,3 +1,5 @@
+# Historical worker implementations. The revised Figure 3 calculation
+# runs via python -m refit and the final two cells of dommbacktowowa.ipynb.
 import numpy as np
 from multiprocessing import get_context, Pool
 import emcee
